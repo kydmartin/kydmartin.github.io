@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Martin Kayondo, Ph.D. candidate in systems security at Seoul National University. Research in hardware–software co-design, memory safety, compartmentalization, and trusted execution.">
+<meta name="author" content="Martin Kayondo">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Martin Kayondo — Systems Security">
+<meta property="og:description" content="Systems security research at Seoul National University: hardware–software co-design, memory safety, and trusted execution.">
+<meta property="og:url" content="https://seccompgeek.github.io/">
+<link rel="canonical" href="https://seccompgeek.github.io/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/theme.js"></script><script src="assets/site.js" defer></script>
+<title>Martin Kayondo — Systems Security</title>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap header-inner"><a class="brand" href="#home">Martin Kayondo</a><nav aria-label="Main navigation"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#background">Background</a><a href="#contact">Contact</a></nav><button class="theme" type="button" aria-label="Switch to dark theme" hidden><span aria-hidden="true">◐</span></button></div></header>
+<div class="wrap page-layout" id="home">
+<aside class="profile" aria-label="Profile and academic links">
+<img class="portrait" src="assets/portrait.jpg" alt="Portrait of Martin Kayondo" width="164" height="164" fetchpriority="high">
+<div class="profile-identity"><h1>Martin Kayondo</h1><p class="profile-role">Ph.D. Candidate</p><p class="profile-affiliation">Electrical and Computer Engineering<br>Seoul National University</p><p class="profile-location">Seoul, Republic of Korea</p></div>
+<div class="profile-links"><a href="mailto:kayondo@snu.ac.kr">kayondo@snu.ac.kr</a><a href="https://scholar.google.com/citations?user=WbrZVJoAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a><a href="https://dblp.org/pid/353/7547.html">DBLP <span aria-hidden="true">↗</span></a><a href="https://github.com/seccompgeek">GitHub <span aria-hidden="true">↗</span></a><a class="cv-link" href="assets/Martin_Kayondo_CV.pdf">Curriculum vitae <span class="file-label">PDF</span></a></div>
+</aside>
+<main id="main" tabindex="-1">
+<section class="about content-section" aria-labelledby="about-title"><h2 id="about-title">About</h2><p>I am a Ph.D. candidate in systems security at Seoul National University, advised by Prof. Yunheung Paek. My research develops hardware–software security mechanisms for heterogeneous computing systems, where CPUs, accelerators, and microcontrollers interact across cloud, edge, and embedded platforms.</p><p>I investigate how compiler techniques, architectural protection mechanisms, and trusted execution can strengthen memory safety, compartmentalization, and confidential computing — particularly when independently protected components share resources and exchange sensitive state.</p></section>
+<section class="content-section" id="research" aria-labelledby="research-title"><h2 id="research-title">Research interests</h2><div class="research-grid">
+<article class="research-topic"><h3>Memory safety &amp; compartmentalization</h3><p>Compiler-assisted and hardware-backed protection of security-critical state, isolation of untrusted code, and spatial and temporal memory safety.</p></article>
+<article class="research-topic"><h3>Confidential computing &amp; accelerators</h3><p>Secure accelerator sharing, confidential execution, and resource allocation across mutually distrustful workloads.</p></article>
+<article class="research-topic"><h3>Secure edge &amp; autonomous systems</h3><p>Protection of latency-sensitive AI workloads and hardware-rooted authorization in connected vehicles.</p></article>
+<article class="research-topic"><h3>Composable trusted execution</h3><p>Combining architectural protections and system-level access controls across heterogeneous processor domains.</p></article>
+</div></section>
+<section class="content-section publications" id="publications" aria-labelledby="publications-title"><div class="section-title-row"><h2 id="publications-title">Publications</h2><a class="small-link" href="https://dblp.org/pid/353/7547.html">Full list on DBLP ↗</a></div><div class="publication-toolbar"><div class="filters" role="group" aria-label="Filter publications" hidden><button type="button" class="filter" data-filter="all" aria-pressed="true" aria-controls="publication-list">All work</button><button type="button" class="filter" data-filter="conference" aria-pressed="false" aria-controls="publication-list">Conferences</button><button type="button" class="filter" data-filter="journal" aria-pressed="false" aria-controls="publication-list">Journals</button></div><p id="publication-count" role="status" aria-live="polite" aria-atomic="true">6 publications</p></div><p class="pub-note">* Equal contribution (co-first authors).</p><div id="publication-list"><article class="pub" data-type="journal"><div class="venue">Computers &amp; Security<span class="year">Jan. 2027 issue</span></div><div><h3>Hardware-assisted isolation of Rust from unsafe languages on ARM</h3><p class="authors">Junseung You*, <strong>Martin Kayondo*</strong>, Donghyun Kwon, Yunheung Paek</p><div class="pub-links"><a href="https://doi.org/10.1016/j.cose.2026.105174">Publisher ↗</a></div></div></article>
+<article class="pub" data-type="conference"><div class="venue">NDSS<span class="year">2026</span></div><div><h3>SECV: Securing Connected Vehicles with Hardware Trust Anchors</h3><p class="authors"><strong>Martin Kayondo*</strong>, Junseung You*, Eunmin Kim, Jiwon Seo, Yunheung Paek</p><div class="pub-links"><a href="https://www.ndss-symposium.org/ndss-paper/secv-securing-connected-vehicles-with-hardware-trust-anchors/">Paper ↗</a><a href="https://www.ndss-symposium.org/wp-content/uploads/2026-f106-paper.pdf">PDF ↗</a></div></div></article>
+<article class="pub" data-type="journal"><div class="venue">IEEE T-ASE<span class="year">2025</span></div><div><h3>ROSec: Intra-Process Isolation for ROS Composition With Memory Protection Keys</h3><p class="authors">Jiwon Seo*, <strong>Martin Kayondo*</strong>, Jeonghwan Kang, Kyeongryong Lee, Donghyun Kwon, Yunheung Paek</p><div class="pub-links"><a href="https://doi.org/10.1109/TASE.2024.3525050">Publisher ↗</a></div></div></article>
+<article class="pub" data-type="conference"><div class="venue">USENIX Security<span class="year">2024</span></div><div><h3>MetaSafe: Compiling for Protecting Smart Pointer Metadata to Ensure Safe Rust Integrity</h3><p class="authors"><strong>Martin Kayondo</strong>, Inyoung Bang, Yeongjun Kwak, Hyungon Moon, Yunheung Paek</p><div class="pub-links"><a href="https://www.usenix.org/conference/usenixsecurity24/presentation/kayondo">Paper &amp; presentation ↗</a></div></div></article>
+<article class="pub" data-type="journal"><div class="venue">IEEE Access<span class="year">2024</span></div><div><h3>Enhancing a Lock-and-Key Scheme With MTE to Mitigate Use-After-Frees</h3><p class="authors">Inyoung Bang, <strong>Martin Kayondo</strong>, Junseung You, Donghyun Kwon, Yeongpil Cho, Yunheung Paek</p><div class="pub-links"><a href="https://doi.org/10.1109/ACCESS.2023.3343777">Publisher ↗</a></div></div></article>
+<article class="pub" data-type="conference"><div class="venue">USENIX Security<span class="year">2023</span></div><div><h3>TRust: A Compilation Framework for In-process Isolation to Protect Safe Rust against Untrusted Code</h3><p class="authors">Inyoung Bang, <strong>Martin Kayondo</strong>, Hyungon Moon, Yunheung Paek</p><div class="pub-links"><a href="https://www.usenix.org/conference/usenixsecurity23/presentation/bang">Paper &amp; presentation ↗</a></div></div></article></div></section>
+<section class="content-section" id="teaching" aria-labelledby="teaching-title"><h2 id="teaching-title">Teaching</h2><div class="entry"><div class="date">2026 — Present</div><div><h3>Lecturer · Sungshin Women’s University</h3><p>Graduate-level instruction in computer systems and security.</p><ul class="course-list"><li><strong>Performance Evaluation</strong> — evaluation and analysis of computing systems.</li><li><strong>Architecture Security</strong> — architectural mechanisms and system-level security.</li></ul></div></div></section>
+<section class="content-section" id="background" aria-labelledby="background-title"><h2 id="background-title">Education &amp; recognition</h2><div class="timeline">
+<div class="entry"><div class="date">2020 — Present</div><div><h3>Integrated M.S./Ph.D., Electrical and Computer Engineering</h3><p>Seoul National University · Systems Security<br>Advisor: Prof. Yunheung Paek · Expected August 2027</br></p></div></div>
+<div class="entry"><div class="date">2016 — 2020</div><div><h3>B.Sc., Electrical and Computer Engineering</h3><p>Seoul National University</p></div></div>
+<div class="entry"><div class="date">2024</div><div><h3>BK21 Outstanding Graduate Student Award</h3><p>Seoul National University</p></div></div>
+<div class="entry"><div class="date">2024</div><div><h3>Samsung DS Outstanding Paper Award</h3></div></div>
+<div class="entry"><div class="date">2022 — 2023</div><div><h3>Shinyang Cultural Foundation International Scholarship</h3></div></div>
+<div class="entry"><div class="date">2015 — 2020</div><div><h3>Global Korea Scholarship (GKS/KGSP)</h3><p>Selected as the sole awardee from Uganda.</p></div></div>
+</div></section>
+<section class="content-section" id="contact" aria-labelledby="contact-title"><h2 id="contact-title">Contact</h2><p>Department of Electrical and Computer Engineering<br>Seoul National University · Seoul, Republic of Korea</p><p><a href="mailto:kayondo@snu.ac.kr">kayondo@snu.ac.kr</a></p></section>
+</main></div>
+<footer class="footer"><div class="wrap"><p>© Martin Kayondo · Updated December 2026</p><a href="#home">Back to top ↑</a></div></footer>
+</body></html>

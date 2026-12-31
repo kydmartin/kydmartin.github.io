@@ -1,6 +1,6 @@
 # Martin Kayondo · research portfolio
 
-A static, responsive research portfolio for **seccompgeek**, intended for **https://seccompgeek.github.io/**. The site runs without a build step, frameworks, remote fonts, analytics, or a backend.
+A static, responsive research portfolio for **kydmartin**, intended for **https://kydmartin.github.io/**. The site runs without a build step, frameworks, remote fonts, analytics, or a backend.
 
 ## Preview locally
 
@@ -28,13 +28,13 @@ Update the footer date when making substantive edits. If your address changes, u
 
 ## Publish to your GitHub account
 
-Repository: https://github.com/seccompgeek/seccompgeek.github.io. Publish the `main` branch from the repository root using GitHub Pages.
+Repository: https://github.com/kydmartin/kydmartin.github.io. Publish the `main` branch from the repository root using GitHub Pages.
 
-1. Sign in to GitHub as **seccompgeek**.
-2. Create a repository named exactly **seccompgeek.github.io**. If it already exists, review its contents before updating it.
+1. Sign in to GitHub as **kydmartin**.
+2. Create a repository named exactly **kydmartin.github.io**. If it already exists, review its contents before updating it.
 3. Put the contents of this directory in the repository root: `index.html`, `404.html`, `assets/`, and `.nojekyll` (the README is optional). Do not upload the containing folder, the ZIP itself, preview screenshots, or validation files.
 4. In **Settings → Pages**, choose **Deploy from a branch**, then **main** and **/ (root)**, and save.
-5. Check that the deployment succeeds, then visit **https://seccompgeek.github.io/**. GitHub says publication can take up to 10 minutes. Verify the CV, theme control, filters, and mobile layout on the live address.
+5. Check that the deployment succeeds, then visit **https://kydmartin.github.io/**. GitHub says publication can take up to 10 minutes. Verify the CV, theme control, filters, and mobile layout on the live address.
 
 GitHub’s current instructions: https://docs.github.com/en/pages/quickstart and https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site.
 
